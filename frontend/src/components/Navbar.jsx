@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { Search, Menu, X } from "lucide-react";
-import logo from "../assets/logo.png"; // change filename as per your actual logo name
+import logo from "../assets/LOGO.png"; // change filename as per your actual logo name
 
 
 const Navbar = () => {
